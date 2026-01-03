@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "phone": "470-641-1796",
+    "product": "Milk",
+    "expiresOn": "2026-02-27",
+    "remindBeforeDays": 1
+  }
+]
